@@ -1,16 +1,41 @@
-# React + Vite
+# Satti Bhanu Suma Sri - Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive personal portfolio website built with React.
 
-Currently, two official plugins are available:
+## 👩‍💻 About
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+I am a Python Full Stack Developer focused on building responsive,
+practical and user-friendly web applications.
 
-## React Compiler
+## 🛠️ Technologies
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- HTML5
+- CSS3
+- JavaScript
+- React
+- Python
+- Django
+- SQL
+- MongoDB
+- Git & GitHub
 
-## Expanding the Oxlint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Responsive portfolio design
+- Mobile navigation
+- Hero section
+- Skills section
+- Projects section
+- Education and experience
+- Contact section
+- Resume access
+
+## 🌐 Live Portfolio
+
+https://my-portfolio-ajc3jce7n-bhanu-developer.vercel.app/
+
+## 📂 Run Locally
+
+```bash
+npm install
+npm run dev
