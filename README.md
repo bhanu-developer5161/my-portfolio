@@ -32,8 +32,7 @@ practical and user-friendly web applications.
 
 ## 🌐 Live Portfolio
 
-https://my-portfolio-ajc3jce7n-bhanu-developer.vercel.app/
-
+https://my-portfolio-six-ruby-wnhvk44ek4.vercel.app/
 ## 📂 Run Locally
 
 ```bash
