@@ -3,141 +3,68 @@ import {
   MapPin,
   BriefcaseBusiness,
   Code2,
+  BrainCircuit,
+  FolderKanban,
 } from "lucide-react";
 
 function About() {
+  const highlights = [
+    {
+      icon: <Code2 size={21} />,
+      label: "FULL STACK DEVELOPMENT",
+      title: "Building web applications",
+      description: "Python, Django, Django REST Framework, React and database-driven applications.",
+    },
+    {
+      icon: <BrainCircuit size={21} />,
+      label: "GENERATIVE AI",
+      title: "Exploring intelligent solutions",
+      description: "RAG, LLMs, LangChain, embeddings, prompt engineering and document question answering.",
+    },
+    {
+      icon: <FolderKanban size={21} />,
+      label: "PRACTICAL PROJECTS",
+      title: "Learning by building",
+      description: "RAG Research Assistant, AI Resume Analyzer and Student Management System.",
+    },
+  ];
+
   return (
     <section id="about" className="about-section">
       <div className="section-container">
-
-        {/* Section Heading */}
         <div className="section-heading">
           <span>01 — ABOUT ME</span>
-
-          <h2>
-            Turning ideas into <strong>web experiences.</strong>
-          </h2>
-
-          <p>
-            A little bit about who I am, what I do and what I'm
-            working towards.
-          </p>
+          <h2>Building useful apps with <strong>web & AI.</strong></h2>
+          <p>A little about my background, technical interests and the work I enjoy building.</p>
         </div>
 
-        {/* About Grid */}
-        <div className="about-grid">
-
-          {/* About Text */}
-          <div className="about-text">
-
+        <div className="about-intro-card">
+          <div className="about-intro-copy">
+            <span className="about-eyebrow">HELLO, I'M BHANU</span>
+            <h3>Python Full Stack Developer <span>focused on Generative AI.</span></h3>
             <p>
-              I'm <strong>Bhanu Suma Sri</strong>, a Python Full Stack
-              Developer focused on building modern, responsive and
-              user-friendly web applications.
+              I'm <strong>Satti Bhanu Suma Sri</strong>, an MCA graduate with hands-on
+              experience building web applications and exploring Generative AI.
+              I enjoy turning ideas into practical applications, learning new
+              technologies and improving my development skills through projects.
             </p>
-
-            <p>
-              I work across both frontend and backend development,
-              creating practical applications using{" "}
-              <strong>
-                Python, Django, React, JavaScript, SQL
-              </strong>{" "}
-              and MongoDB.
-            </p>
-
-            <p>
-              I strengthen my development skills through hands-on
-              projects, coding practice and continuous learning. I
-              also use Git and GitHub to manage and showcase my work.
-            </p>
-
-            {/* Highlights */}
-            <div className="about-highlights">
-
-              <div className="about-highlight">
-                <Code2 size={21} />
-
-                <div>
-                  <h4>Full Stack Development</h4>
-                  <p>Frontend + Backend</p>
-                </div>
-              </div>
-
-              <div className="about-highlight">
-                <BriefcaseBusiness size={21} />
-
-                <div>
-                  <h4>Project Focused</h4>
-                  <p>Real-world applications</p>
-                </div>
-              </div>
-
-            </div>
-
           </div>
-
-          {/* Information Cards */}
-          <div className="about-info">
-
-            {/* Education */}
-            <div className="info-card">
-
-              <div className="info-icon">
-                <GraduationCap size={22} />
-              </div>
-
-              <div>
-                <span>EDUCATION</span>
-
-                <h3>MCA</h3>
-
-                <p>
-                  S.D. College of Information Technology
-                </p>
-              </div>
-
-            </div>
-
-            {/* Technical Focus */}
-            <div className="info-card">
-
-              <div className="info-icon">
-                <Code2 size={22} />
-              </div>
-
-              <div>
-                <span>TECHNICAL FOCUS</span>
-
-                <h3>Python Full Stack</h3>
-
-                <p>
-                  Python • Django • React • JavaScript
-                </p>
-              </div>
-
-            </div>
-
-            {/* Location */}
-            <div className="info-card">
-
-              <div className="info-icon">
-                <MapPin size={22} />
-              </div>
-
-              <div>
-                <span>LOCATION</span>
-
-                <h3>India</h3>
-
-                <p>
-                  Open to development opportunities
-                </p>
-              </div>
-
-            </div>
-
+          <div className="about-profile-facts">
+            <div><GraduationCap size={18} /><span><small>EDUCATION</small><strong>MCA · 80%</strong></span></div>
+            <div><MapPin size={18} /><span><small>LOCATION</small><strong>Andhra Pradesh, India</strong></span></div>
+            <div><BriefcaseBusiness size={18} /><span><small>CAREER INTEREST</small><strong>Python Full Stack / GenAI</strong></span></div>
           </div>
+        </div>
 
+        <div className="about-highlights-grid">
+          {highlights.map((item) => (
+            <article className="about-highlight-card" key={item.label}>
+              <div className="about-highlight-icon">{item.icon}</div>
+              <span>{item.label}</span>
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+            </article>
+          ))}
         </div>
       </div>
     </section>

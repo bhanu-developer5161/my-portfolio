@@ -59,7 +59,7 @@ function Contact() {
                 <span>Location</span>
 
                 <p>
-                  Hyderabad, India
+                  Andhra Pradesh, India
                 </p>
               </div>
 

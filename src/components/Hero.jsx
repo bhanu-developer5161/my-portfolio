@@ -1,6 +1,7 @@
 import {
   ArrowDown,
   ExternalLink,
+  Download,
   Code2,
   Database,
   GitBranch,
@@ -24,7 +25,7 @@ function Hero() {
           </div>
 
           <p className="hero-small-text">
-            PYTHON FULL STACK DEVELOPER
+            PYTHON FULL STACK & GENERATIVE AI DEVELOPER
           </p>
 
           <h1>
@@ -34,13 +35,13 @@ function Hero() {
           </h1>
 
           <h2>
-            I build <span>modern web applications.</span>
+            I build <span>web apps & AI-powered solutions.</span>
           </h2>
 
           <p className="hero-description">
-            Python Full Stack Developer focused on creating responsive,
-            practical and user-friendly web applications using Python,
-            Django, React and modern web technologies.
+            MCA graduate and developer building practical web applications and
+            Generative AI solutions with Python, Django, React, LangChain
+            and Retrieval-Augmented Generation (RAG).
           </p>
 
           <div className="hero-buttons">
@@ -61,6 +62,16 @@ function Hero() {
             >
               View Resume
               <ExternalLink size={16} />
+            </a>
+
+            <a
+              href="/resume.pdf"
+              download="Satti_Bhanu_Suma_Sri_Resume.pdf"
+              className="btn btn-secondary"
+              aria-label="Download latest resume PDF"
+            >
+              Download Resume
+              <Download size={16} />
             </a>
 
           </div>
@@ -119,12 +130,12 @@ function Hero() {
 
           <div className="profile-floating-card profile-card-two">
             <Database size={17} />
-            <span>SQL + MongoDB</span>
+            <span>LLMs + RAG</span>
           </div>
 
           <div className="profile-floating-card profile-card-three">
             <GitBranch size={17} />
-            <span>Git & GitHub</span>
+            <span>LangChain + FastAPI</span>
           </div>
 
         </div>
